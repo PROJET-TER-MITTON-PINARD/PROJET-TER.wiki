@@ -2,4 +2,4 @@
 
 [Cahier des charges](https://github.com/PROJET-TER-MITTON-PINARD/PROJET-TER/blob/Documents/CAHIER_DES_CHARGES.pdf)
 
-[Plan de développement](file:///C:/Users/C%C3%A9dric/Desktop/TER-R%C3%A9union/PLAN_DE_DEVELOPPEMENT.pdf)
+[Plan de développement](C:/Users/C%C3%A9dric/Desktop/TER-R%C3%A9union/PLAN_DE_DEVELOPPEMENT.pdf)
