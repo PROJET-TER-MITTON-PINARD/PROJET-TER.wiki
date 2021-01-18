@@ -14,6 +14,6 @@
 ***
 
 ### [Plan de développement](https://github.com/PROJET-TER-MITTON-PINARD/PROJET-TER/blob/Documents/PLAN_DE_DEVELOPPEMENT.pdf)
-> [Diagramme de Gantt - Plan de développement](https://github.com/PROJET-TER-MITTON-PINARD/PROJET-TER/blob/Documents/CAHIER_DE_RECETTE_ANNEXE_1.png)
+> [Diagramme de Gantt - Plan de développement](https://github.com/PROJET-TER-MITTON-PINARD/PROJET-TER/blob/Documents/ganttTer.pdf)
 
 > [Découpage des tâches - Plan de développement](https://github.com/PROJET-TER-MITTON-PINARD/PROJET-TER/blob/Documents/PLAN_DE_DEV_TACHES.ods)
