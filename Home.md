@@ -8,4 +8,4 @@ Encadrant : Alexandre DEMEURE.
 
 Vous trouverez dans le wiki, tous les liens menant vers les documents demandés pour notre projet.
 
-Tous les documents sont disponibles dans le repository suivant : [github.com/PROJET-TER-MITTON-PINARD/doc-basic-linechart](https://github.com/PROJET-TER-MITTON-PINARD/doc-basic-linechart)
+Tous les documents sont disponibles dans le repository [github.com/PROJET-TER-MITTON-PINARD/doc-basic-linechart](https://github.com/PROJET-TER-MITTON-PINARD/doc-basic-linechart) et dans la rubrique [Documents](https://github.com/PROJET-TER-MITTON-PINARD/PROJET-TER/wiki/Documents) du wiki.
