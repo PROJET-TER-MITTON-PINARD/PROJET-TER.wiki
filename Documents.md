@@ -26,7 +26,7 @@
 
 ***
 
-### [Documentation interne](https://github.com/PROJET-TER-MITTON-PINARD/PROJET-TER/blob/Documents/PLAN_DE_DEVELOPPEMENT.pdf)
+### [Documentation interne](https://github.com/PROJET-TER-MITTON-PINARD/doc-basic-linechart/tree/main/DOCUMENTATION_INTERNE)
 
 ***
 
@@ -50,7 +50,7 @@
 
 ### Démonstration
 
-> [Vidéo](https://github.com/PROJET-TER-MITTON-PINARD/PROJET-TER/wiki/Comptes-rendus-r%C3%A9unions)
+> [Vidéo](https://www.youtube.com/watch?v=3O2t02AOyZk)
 
 > [Exemples en ligne](https://projet-ter-mitton-pinard.github.io/)
 
