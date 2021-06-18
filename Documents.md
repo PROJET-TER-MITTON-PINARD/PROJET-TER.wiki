@@ -20,7 +20,7 @@
 
 ***
 
-### [Plan de tests](https://github.com/PROJET-TER-MITTON-PINARD/PROJET-TER/blob/Documents/PLAN_DE_DEVELOPPEMENT.pdf)
+### [Plan de tests](https://github.com/PROJET-TER-MITTON-PINARD/doc-basic-linechart/blob/main/PLAN_DE_TEST.pdf)
 
 > [Code source application de test](https://github.com/PROJET-TER-MITTON-PINARD/lib-basic-linechart-test)
 
