@@ -2,7 +2,7 @@
 
 ***
 
-### [Cahier des charges](https://github.com/PROJET-TER-MITTON-PINARD/PROJET-TER/blob/Documents/CAHIER_DES_CHARGES.pdf)
+### [Cahier des charges](https://github.com/PROJET-TER-MITTON-PINARD/doc-basic-linechart/blob/main/CAHIER_DES_CHARGES.pdf)
 
 ***
 
