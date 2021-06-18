@@ -7,9 +7,6 @@
 ***
 
 ### [Cahier de recette](https://github.com/PROJET-TER-MITTON-PINARD/PROJET-TER/blob/Documents/CAHIER_DE_RECETTE.pdf)
-> [Annexe 1 - Cahier de recette](https://github.com/PROJET-TER-MITTON-PINARD/PROJET-TER/blob/Documents/CAHIER_DE_RECETTE_ANNEXE_1.png)
-
-> [Annexe 2 - Cahier de recette](https://github.com/PROJET-TER-MITTON-PINARD/PROJET-TER/blob/Documents/CAHIER_DE_RECETTE_ANNEXE_2.png)
 
 ***
 
